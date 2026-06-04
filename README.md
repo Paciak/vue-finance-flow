@@ -1,6 +1,6 @@
 # FinanceFlow – Osobisty Asystent Budżetowy
 
-Aplikacja typu SPA (Single Page Application) do zarządzania finansami osobistymi, stworzona w ramach projektu zaliczeniowego. Pozwala na śledzenie przychodów i wydatków w czasie rzeczywistym.
+Projekt aplikacji do zarządzania finansami osobistymi w Vue.js 3.
 
 ## Funkcje aplikacji
 - **Rejestracja transakcji:** Dodawanie wpisów z podziałem na przychody i wydatki.
@@ -18,6 +18,5 @@ Aplikacja typu SPA (Single Page Application) do zarządzania finansami osobistym
 
 1. **Pobierz projekt:**
    ```bash
-   git clone [https://github.com/Paciak/vue-finance-flow](https://github.com/Paciak/vue-finance-flow)
+   git clone [https://github.com/Paciak/vue-finance-flow.git](https://github.com/Paciak/vue-finance-flow.git)
    cd vue-finance-flow
-```
